@@ -31,14 +31,14 @@ Focus: **Frontend Engineering · Test Development (SDET) · Data Visualization &
 
 ### 精选原创项目 / Featured Projects
 
-#### 1. [EV Signal Workbench](https://github.com/fengjiali29-ai/ev-signal-workbench) — 动力电池健康与高密度时序信号分析工作台
+#### 1. [EV Signal Workbench](https://github.com/fengjiali29-ai/ev-signal-workbench) — 动力电池健康与高密度时序信号分析工作台 · [在线演示 (Live Demo)](https://fengjiali29-ai.github.io/ev-signal-workbench/)
 - **技术栈**：`Vue 3` · `TypeScript` · `ECharts` · `Web Worker` · `Vitest` · `Playwright` · `GitHub Actions`
 - **核心亮点**：
   - 针对新能源汽车电池（SOH/充放电）10 万级采样波形，在浏览器端实现 **LTTB 视觉保真降采样**（压缩 98%+ 点数）与 **Web Worker 离屏信号计算**（$O(N)$ 移动平均滤波、Hann 窗 Radix-2 FFT 频谱、残差 Z-Score 异常检测）；
   - 内置 **CSV 数据质量审计（QA Audit）**（自动识别 BOM、缺失值、列截断、时间戳乱序并生成评分报告）；
   - 配套 Vitest 单元测试 + Playwright E2E 自动化测试 + GitHub Pages 自动部署。
 
-#### 2. [Hot100 ACM Studio](https://github.com/fengjiali29-ai/hot100-acm-studio) — 浏览器端 ACM 模式刷题与沙箱判题工作台
+#### 2. [Hot100 ACM Studio](https://github.com/fengjiali29-ai/hot100-acm-studio) — 浏览器端 ACM 模式刷题与沙箱判题工作台 · [在线演示 (Live Demo)](https://fengjiali29-ai.github.io/hot100-acm-studio/)
 - **技术栈**：`Vue 3` · `TypeScript` · `Web Worker Sandbox` · `Vitest` · `GitHub Actions`
 - **核心亮点**：
   - 面向校招笔试 ACM 标准输入输出模式，设计 **Blob Web Worker 隔离判题沙箱**，支持 `AC / WA / RE / TLE` 判题与死循环硬超时终止；
