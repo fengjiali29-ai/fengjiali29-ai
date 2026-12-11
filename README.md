@@ -42,8 +42,8 @@ Focus: **Frontend Engineering · Test Development (SDET) · Data Visualization &
 - **技术栈**：`Vue 3` · `TypeScript` · `CodeMirror 6` · `Pyodide (Python 3 WASM)` · `Web Worker` · `Vitest`
 - **核心亮点**：
   - 集成 **CodeMirror 6 专业代码编辑器**（语法高亮、行号、括号配对、亮暗主题、`Ctrl+Enter` 快捷键）与全屏锁定 IDE 三栏分屏；
-  - 支持 **Python 3（Pyodide WebAssembly Worker）与 JavaScript 双语言真实 ACM 判题**，内置死循环硬超时终止（TLE 沙箱回收）；
-  - 收录 **73 道校招高频 ACM 题库（219 组测试数据全部经双语言自动化回归校验通过）**，支持自定义 `stdin` 调试、笔记与 JSON 进度备份。
+  - 支持 **Python 3（Pyodide WASM Worker）与 JavaScript 在线实时 ACM 判题**（带死循环 TLE 沙箱回收），并提供全套 **C++17 ACM 模板与语法高亮导出**；
+  - 收录 **完整 100 道校招 Hot 100 ACM 题库（300 组测试数据全部经双语言自动化回归校验通过）**，支持自定义 `stdin` 调试、笔记与 JSON 进度备份。
 
 ---
 
