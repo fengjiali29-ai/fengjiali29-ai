@@ -35,14 +35,15 @@ Focus: **Frontend Engineering · Test Development (SDET) · Data Visualization &
 - **技术栈**：`Vue 3` · `TypeScript` · `ECharts` · `Web Worker` · `Vitest` · `Playwright` · `GitHub Actions`
 - **核心亮点**：
   - 针对新能源汽车电池（SOH/充放电）10 万级采样波形，在浏览器端实现 **LTTB 视觉保真降采样**（压缩 98%+ 点数）与 **Web Worker 离屏信号计算**（$O(N)$ 移动平均滤波、Hann 窗 Radix-2 FFT 频谱、残差 Z-Score 异常检测）；
-  - 内置 **CSV 数据质量审计（QA Audit）**（自动识别 BOM、缺失值、列截断、时间戳乱序并生成评分报告）；
+  - 支持**双通道叠加对比**（自动双 Y 轴适配 + 实时计算 SOH 预测误差 `MAE / RMSE / Max Err / R²`）与 **CSV 数据质量审计（QA Audit）**；
   - 配套 Vitest 单元测试 + Playwright E2E 自动化测试 + GitHub Pages 自动部署。
 
-#### 2. [Hot100 ACM Studio](https://github.com/fengjiali29-ai/hot100-acm-studio) — 浏览器端 ACM 模式刷题与沙箱判题工作台 · [在线演示 (Live Demo)](https://fengjiali29-ai.github.io/hot100-acm-studio/)
-- **技术栈**：`Vue 3` · `TypeScript` · `Web Worker Sandbox` · `Vitest` · `GitHub Actions`
+#### 2. [Hot100 ACM Studio](https://github.com/fengjiali29-ai/hot100-acm-studio) — 浏览器端校招高频 ACM 刷题 IDE · [在线演示 (Live Demo)](https://fengjiali29-ai.github.io/hot100-acm-studio/)
+- **技术栈**：`Vue 3` · `TypeScript` · `CodeMirror 6` · `Pyodide (Python 3 WASM)` · `Web Worker` · `Vitest`
 - **核心亮点**：
-  - 面向校招笔试 ACM 标准输入输出模式，设计 **Blob Web Worker 隔离判题沙箱**，支持 `AC / WA / RE / TLE` 判题与死循环硬超时终止；
-  - 支持自定义 `stdin` 调试、期望/实际输出 Diff、本地进度与笔记持久化（JSON 导入/导出）以及 Vitest 全量题库自动校验。
+  - 集成 **CodeMirror 6 专业代码编辑器**（语法高亮、行号、括号配对、亮暗主题、`Ctrl+Enter` 快捷键）与全屏锁定 IDE 三栏分屏；
+  - 支持 **Python 3（Pyodide WebAssembly Worker）与 JavaScript 双语言真实 ACM 判题**，内置死循环硬超时终止（TLE 沙箱回收）；
+  - 收录 **73 道校招高频 ACM 题库（219 组测试数据全部经双语言自动化回归校验通过）**，支持自定义 `stdin` 调试、笔记与 JSON 进度备份。
 
 ---
 
